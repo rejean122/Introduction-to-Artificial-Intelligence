@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+	<!-- insert your AIML categories here -->
+  <category>
+    <!--To start bot, type "Hi"-->
+    <pattern>HI</pattern>
+    <template>Welcome to the Patriots University CS career advisor chatbot. I can help you learn about Computer Science careers or assist you in choosing one based on your interests. What would you like to do?
+        <button>
+            <text>Learn more</text>
+            <postback>Learn more</postback>
+        </button>
+        <button>
+            <text>Help me choose a career</text>
+            <postback>Help me</postback>
+        </button>
+        <button>
+            <text>End Chat</text>
+            <postback>End</postback>
+        </button>
+    </template>
+  </category>
+
+  <category>
+    <!-- Wildcard -->
+    <pattern>*</pattern>
+    <template>I do not recognize that answer. Please type "Help" to see available options.</template>
+  </category>
+
+  <category>
+    <!-- Help Menu -->
+    <pattern>HELP</pattern>
+    <template>Help Menu
+    <br></br><br></br>
+    To help you choose a career, select "Help me".
+        <button>
+            <text>Help me</text>
+            <postback>Help me</postback>
+        </button>
+    <br></br><br></br>
+    To browse among a few selected careers, select "Browse".
+        <button>
+            <text>Browse</text>
+            <postback>Learn more</postback>
+        </button>
+    <br></br><br></br>
+    To end the chat, select "End Chat".
+        <button>
+            <text>End Chat</text>
+            <postback>End</postback>
+        </button>
+    </template>
+  </category>
+  
+  <category>
+    <!-- End -->
+      <pattern>End</pattern>
+      <template>Good luck with your career search! We're here if you need help again.</template>
+	</category>
+
+</aiml>

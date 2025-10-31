@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+	<!-- Learn More Categories -->
+
+  <category>
+    <pattern>LEARN MORE</pattern>
+    <template>Here are five IT careers you might be interested in:
+      <button>
+        <text>Software Engineer</text>
+        <postback>Software Engineer</postback>
+      </button>
+      <button>
+        <text>Cybersecurity Specialist</text>
+        <postback>Cybersecurity Specialist</postback>
+      </button>
+      <button>
+        <text>Data Scientist</text>
+        <postback>Data Scientist</postback>
+      </button>
+      <button>
+        <text>IT Support Specialist</text>
+        <postback>IT Support Specialist</postback>
+      </button>
+      <button>
+        <text>Cloud Engineer</text>
+        <postback>Cloud Engineer</postback>
+      </button>
+    </template>
+  </category>
+</aiml>

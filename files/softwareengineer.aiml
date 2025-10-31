@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- Software Engineer -->
+  <category>
+    <pattern>SOFTWARE ENGINEER</pattern>
+    <template>A Software Engineer writes code to create software and apps that people use every day.
+      <button>
+          <text>Learn more!</text>
+          <url>https://www.wgu.edu/career-guide/information-technology/software-engineer-career.html</url>
+      </button>
+      <button>
+          <text>Browse other careers</text>
+          <postback>Learn More</postback>
+      </button>
+      <button>
+          <text>End Chat</text>
+          <postback>End</postback>
+      </button>
+    </template>
+  </category>
+
+</aiml>

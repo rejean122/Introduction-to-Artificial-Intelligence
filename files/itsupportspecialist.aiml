@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- IT Support Specialist -->
+  <category>
+    <pattern>IT SUPPORT SPECIALIST</pattern>
+    <template>An IT Support Specialist helps people fix computer problems and keeps systems running smoothly.
+      <button>
+          <text>Learn more!</text>
+          <url>https://www.comptia.org/content/it-careers-path-roadmap/it-support-specialist</url>
+      </button>
+      <button>
+          <text>Browse other careers</text>
+          <postback>Learn More</postback>
+      </button>
+      <button>
+          <text>End Chat</text>
+          <postback>End</postback>
+      </button>
+    </template>
+  </category>
+
+</aiml>

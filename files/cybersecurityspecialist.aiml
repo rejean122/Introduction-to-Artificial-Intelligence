@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- Cybersecurity Specialist -->
+  <category>
+    <pattern>CYBERSECURITY SPECIALIST</pattern>
+    <template>A Cybersecurity Specialist helps protect computers and networks from hackers and cyber threats.
+      <button>
+          <text>Learn more!</text>
+          <url>https://www.comptia.org/content/it-careers-path-roadmap/cybersecurity-specialist</url>
+      </button>
+      <button>
+          <text>Browse other careers</text>
+          <postback>Learn More</postback>
+      </button>
+      <button>
+          <text>End Chat</text>
+          <postback>End</postback>
+      </button>
+    </template>
+  </category>
+
+</aiml>

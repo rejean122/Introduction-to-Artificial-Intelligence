@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- Cloud Engineer -->
+  <category>
+    <pattern>CLOUD ENGINEER</pattern>
+    <template>A Cloud Engineer works with cloud systems and services, ensuring they run smoothly and are secure.
+      <button>
+          <text>Learn more!</text>
+          <url>https://www.wgu.edu/career-guide/information-technology/cloud-engineer-career.html</url>
+      </button>
+      <button>
+          <text>Browse other careers</text>
+          <postback>Learn More</postback>
+      </button>
+      <button>
+          <text>End Chat</text>
+          <postback>End</postback>
+      </button>
+    </template>
+  </category>
+  
+</aiml>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- Data Scientist -->
+  <category>
+    <pattern>DATA SCIENTIST</pattern>
+    <template>A Data Scientist analyzes data to find useful insights and help businesses make decisions.
+      <button>
+          <text>Learn more!</text>
+          <url>https://www.wgu.edu/career-guide/information-technology/data-scientist-career.html</url>
+      </button>
+      <button>
+          <text>Browse other careers</text>
+          <postback>Learn More</postback>
+      </button>
+      <button>
+          <text>End Chat</text>
+          <postback>End</postback>
+      </button>
+    </template>
+  </category>
+
+</aiml>

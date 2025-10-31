@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+	<category>
+	    <pattern>HELP ME</pattern>
+	    <template>I can help you choose a career. Let's get started.
+	     <button>
+	         <text>Let's go!</text>
+	         <postback>start</postback>
+         </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>START</pattern>
+	    <template>Do you like working with technology and solving problems?
+	    <button>
+	        <text>Yes</text>
+	        <postback>question1</postback>
+        </button>
+        <button>
+            <text>No</text>
+            <postback>end</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>QUESTION1</pattern>
+	    <template>Do you prefer working with code, analyzing data, or solving technical problems?
+	    <button>
+	        <text>Code</text>
+	        <postback>question2</postback>
+        </button>
+        <button>
+            <text>Data</text>
+            <postback>question3</postback>
+        </button>
+        <button>
+            <text>Technical Support</text>
+            <postback>itsupport</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>QUESTION2</pattern>
+	    <template>Do you like building software or managing cloud systems?
+	    <button>
+	        <text>Software</text>
+	        <postback>software</postback>
+        </button>
+        <button>
+            <text>Cloud</text>
+            <postback>cloud</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>QUESTION3</pattern>
+	    <template>Do you enjoy analyzing data or protecting systems?
+	    <button>
+	        <text>Analyze Data</text>
+	        <postback>data</postback>
+        </button>
+        <button>
+            <text>Protect Systems</text>
+            <postback>cybersecurity</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>ITSUPPORT</pattern>
+	    <template>Do you enjoy solving technical problems and helping people with their computer issues?
+	    <button>
+	        <text>Yes</text>
+	        <postback>itsupportcareer</postback>
+        </button>
+        <button>
+            <text>No</text>
+            <postback>start</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>SOFTWARE</pattern>
+	    <template>You have been matched with Software Engineer! <br></br>Click "learn more" for more information.
+	    <button>
+	        <text>Learn More</text>
+	        <url>https://www.wgu.edu/career-guide/information-technology/software-engineer-career.html</url>
+        </button>
+        <button>
+            <text>End Chat</text>
+            <postback>end</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>CLOUD</pattern>
+	    <template>You have been matched with Cloud Engineer! <br></br>Click "learn more" for more information.
+	    <button>
+	        <text>Learn More</text>
+	        <url>https://www.wgu.edu/career-guide/information-technology/cloud-engineer-career.html</url>
+        </button>
+        <button>
+            <text>End Chat</text>
+            <postback>end</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>DATA</pattern>
+	    <template>You have been matched with Data Scientist! <br></br>Click "learn more" for more information.
+	    <button>
+	        <text>Learn More</text>
+	        <url>https://www.wgu.edu/career-guide/information-technology/data-scientist-career.html</url>
+        </button>
+        <button>
+            <text>End Chat</text>
+            <postback>end</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>CYBERSECURITY</pattern>
+	    <template>You have been matched with Cybersecurity Specialist! <br></br>Click "learn more" for more information.
+	    <button>
+	        <text>Learn More</text>
+	        <url>https://www.comptia.org/content/it-careers-path-roadmap/cybersecurity-specialist</url>
+        </button>
+        <button>
+            <text>End Chat</text>
+            <postback>end</postback>
+        </button>
+	    </template>
+	</category>
+
+	<category>
+	    <pattern>ITSUPPORTCAREER</pattern>
+	    <template>You have been matched with IT Support Specialist! <br></br>Click "learn more" for more information.
+	    <button>
+	        <text>Learn More</text>
+	        <url>https://www.comptia.org/content/it-careers-path-roadmap/it-support-specialist</url>
+        </button>
+        <button>
+            <text>End Chat</text>
+            <postback>end</postback>
+        </button>
+	    </template>
+	</category>
+</aiml>
